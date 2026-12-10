@@ -3,6 +3,6 @@
 - Nicolás Duque Caballero
 - Gael Hernández Krawietz
 ## Dataset Kaggle
-Dataset: Top 100 Movies
-Archivo CSV utilizado:https://github.com/SteadyHands01/top100-movies-visualisation/blob/main/top_100_movies_full_best_effort.csv
+Dataset: Top 200 Videogames
+Archivo CSV utilizado:(https://www.kaggle.com/datasets/rishidamarla/video-game-sales)
 
